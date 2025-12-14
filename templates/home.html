@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <form action="{{ url_for('predict_datapoint') }}" method="post">
+
+            <input type="text" name="Temperature" required="required" placeholder="Enter Temperature"/><br>
+            <input type="text" name="RH" required="required" placeholder="Enter Humidity"/><br>
+
+            <input type="text" name="WS" required="required" placeholder="Enter Wind Speed"/><br>
+            <input type="text" name="Rain" required="required" placeholder="Enter Rain"/><br>
+            <input type="text" name="FFMC" required="required" placeholder="Enter FFMC"/><br>
+            <input type="text" name="DMC" required="required" placeholder="Enter DMC"/><br>
+
+            <input type="text" name="ISI" required="required" placeholder="Enter ISI"/><br>
+            <input type="text" name="Classes" required="required" placeholder="Enter BUI"/><br>
+            <input type="text" name="Region" required="required" placeholder="Enter Region"/><br><br>
+
+            <button type="submit">Predict</button>
+        </form>
+
+        <h2>prediction is : {{ results }}</h2>
+    </body>
+</html>
